@@ -4,8 +4,13 @@ This wiki is for anyone in the development team to get acquainted with the exist
 
 New pages can be added at anytime for new additions, or you can change any existing pages to update their contents.
 
-Here are some pages you would likely be interested in:
+## Wiki Principles
+* These docs are to explain both the _what_ something is, but also the _why_ something is.
+* Generally, the code is left to explain exactly how something is done. Although you can point out important code snippets.
+* Every system should have at least a single page covering it.
+* Assume the next person to read this (or yourself) has forgotten everything.
 
+## Where to start
 * [Getting Started](getting-started)
 * [Project Overview](project-overview)
 * [Technical Architecture](technical-architecture)
