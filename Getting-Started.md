@@ -6,3 +6,4 @@
 
 ## Useful Pages to Get Familiar
 - [Making your first code change](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Making-your-first-code-change) - Lots of information on the VS setup and development flow
+- [Read the Processes & Practices](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Processes-&-Practices)
