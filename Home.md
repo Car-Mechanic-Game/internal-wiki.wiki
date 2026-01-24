@@ -14,5 +14,5 @@ New pages can be added at anytime for new additions, or you can change any exist
 * [Getting Started](getting-started)
 * [Project Overview](project-overview)
 * [Game Systems](game-systems)
-* [Processes & Practices](processes-practices)
+* [Processes & Practices](Processes-&-Practices)
 
