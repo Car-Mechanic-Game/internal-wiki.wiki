@@ -2,6 +2,7 @@ This page serves as a navigation hub for project processes and practices. This s
 
 # Processes
 - [Kanban Workflow](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Kanban-Workflow)
+- [Code changes](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Making-your-first-code-change)
 
 # Practices
-- [Code Standards](#)
+- [Code Standards](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Code-Standards)
