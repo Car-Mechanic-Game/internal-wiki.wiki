@@ -9,7 +9,6 @@ Blender has six (6) modes. These are:
 ## Edit Mode:
 - Edit mode gives you the option to select vertices, edges and faces
 <img width="239" height="49" alt="image" src="https://github.com/user-attachments/assets/39b793b5-97ed-471b-8be7-45a8e63f1c5d" />
-
 - This mode allows you to manipulate the model to shape it how you want, by giving you the extra following features:
 * Extrude Region: Extends the selected face as far as you pull it.
 * Insert Faces
