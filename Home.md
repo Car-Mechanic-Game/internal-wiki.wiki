@@ -13,13 +13,6 @@ New pages can be added at anytime for new additions, or you can change any exist
 ## Where to start
 * [Getting Started](getting-started)
 * [Project Overview](project-overview)
-* [Technical Architecture](technical-architecture)
 * [Game Systems](game-systems)
-* [Multiplayer](multiplayer)
-* [Tools & Pipeline](tools-pipeline)
 * [Processes & Practices](processes-practices)
-* [Art & Design](art-design)
-* [QA & Testing](qa-testing)
-* [Build & Release](build-release)
-* [Reference](reference)
 
