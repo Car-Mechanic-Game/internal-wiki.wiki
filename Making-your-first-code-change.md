@@ -6,7 +6,7 @@ It is not suggested that you enable the `Visual Studio Integration Tool` as this
 
 Additionally, you should set your settings in the VS toolbar to be using `Development Editor | Win64`. This will ensure that when you rebuild the code in VS it actually gets loaded by Unreal Engine.
 
-Code is split into two folders, `/Private` & `/Public`. When you create a new C++ class, you generally will want to always use the `Public` option. This means that your C++ header (`.h`) file goes into the public directory so any other classes can see your declarations, but the actual implementation in the `.cpp` file will be in the private directory.
+Code is split into two folders, `/Private` & `/Public`. When you create a new C++ class, if the definitions are needed by other modules it goes into Public. This means that your C++ header (`.h`) file goes into the public directory so any other classes can see your declarations, but the actual implementation in the `.cpp` file will be in the private directory.
 
 Also, make sure you have live coding disabled as its just annoying : https://dev.epicgames.com/documentation/en-us/unreal-engine/using-live-coding-to-recompile-unreal-engine-applications-at-runtime#configuration
 
