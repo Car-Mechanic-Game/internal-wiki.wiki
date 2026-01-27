@@ -29,7 +29,36 @@ public:
 ```cpp
 // MyCharacter.cpp
 
-AMyCharacter::Server_UpdateCameraPitch_Implementation(float NewPitch) { ... }
+void AMyCharacter::Server_UpdateCameraPitch_Implementation(float NewPitch) { ... }
 
-AMyCharacter::Server_AttemptPickup_Implementation(AActor* Target) { ... }
+void AMyCharacter::Server_AttemptPickup_Implementation(AActor* Target) { ... }
 ```
+
+## Property Replication
+When replicating properties on an Actor, we have a few options. Either we can use `Replicated` or `ReplicatedUsing`, where the later allows us to trigger some code when the property has been replicated.
+
+Whichever type you use, you need to override the AActor's `GetLifetimeReplicatedProps()` to declare your replication property to the server. The `DOREPLIFETIME()` macro is used to declare a new property to be replicated. With `DOREPLIFETIME_CONDITION()` You can also add conditions such as `COND_SkipOwner` which means that the server won't send the value back to the original actor that the replication initially came from. This can have some useful optimisation applications.
+
+When using the `Replicated` property, anytime the value changes, it is sent to the server who broadcasts it to all the other clients.
+```cpp
+// MyCharacter.h
+public:
+    // Property replication
+    void GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const override;
+
+protected:
+    UPROPERTY(Replicated)
+    int CurrentHealth;
+```
+
+```cpp
+// MyCharacter.cpp
+void AMyCharacter::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const {
+	Super::GetLifetimeReplicatedProps(OutLifetimeProps);
+
+	// Replicated props
+	DOREPLIFETIME(AMyCharacter, CurrentHealth);
+}
+```
+
+**=== TODO: Cover ReplicateUsing ===**
