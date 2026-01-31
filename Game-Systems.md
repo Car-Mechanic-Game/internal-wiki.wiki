@@ -5,4 +5,4 @@ This page is to grow as a navigation hub to key game systems as they get impleme
 
 ## Player
 - [Player Movement](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Player-Movement)
-- [Player Interaction](#)
+- [Player Interaction](https://github.com/Car-Mechanic-Game/internal-wiki/wiki/Player-Interaction)
