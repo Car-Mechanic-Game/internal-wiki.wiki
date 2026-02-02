@@ -28,3 +28,5 @@ Releasing a held object is very similar to picking it up, but this time more of 
 ## ICMInteractable Interface
 
 A generic interactable interface has been provided that any interactable object or actor can inherit from. This interface forces the developer to implement a material for looking at an object and also provides a way the object can configure the prompt text.
+
+When you want to add a new interactable class eg. You make a door that is interactable called `CMInteractableDoor` you need to link an InputAction to the class so the system can determine what keybinds to show the user when they look at it. This mapping can be done in the player class' blueprint. The `InteractableClassToAction` map under the `Interaction` category in the details menu will allow you to map the class to the InputAction.
