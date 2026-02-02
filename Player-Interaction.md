@@ -11,6 +11,16 @@ With this in-mind the following is the flow for picking up an object:
 2. If we find an intractable, we enable a highlight material on it and display a UI prompt.
 3. When a player attempts to pickup an object, an initial check is done on the player with a line trace again.
 4. The player then requests the server's RPC for handling picking up objects, this RPC performs validation (object within range, player looking at it, not held by another etc).
-5. Once the server has validated the request, it informs the object's class to execute the pickup logic
+5. Once the server has validated the request, it informs the object's class to execute the pickup logic.
 6. The object disables physics and movement replication, parenting itself to the player that picked it up (and thus will be replicated by the player now).
-7. The final aspect is the player animation, once an object has been held by the player some animation logic attempts to attach the hand bones to the object's target sockets using [inverse kinematics](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-setups?application_version=4.27)
+7. The final aspect is the player animation, once an object has been held by the player some animation logic attempts to attach the hand bones to the object's target sockets using [inverse kinematics](https://dev.epicgames.com/documentation/en-us/unreal-engine/ik-setups?application_version=4.27).
+
+## Dropping/Throwing an object
+
+Releasing a held object is very similar to picking it up, but this time more of the initial logic is handled by the local client.
+
+1. Player presses down the drop/throw key, this captures the initial time of the drop attempt.
+2. Every tick, the current charge is calculated based on the initial time captured.
+3. Once the player releases the key, the charge stops and calculates how long it was held (_this is clamped_) for how much strength the throw will be.
+4. It then informs the server RPC for dropping/throwing of the strength and the forwards vector it wishes to throw it at.
+5. The server passes the throw information to the object which detaches itself, re-enables any physics and replication, then applies a force to throw the object.
