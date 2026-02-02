@@ -7,8 +7,8 @@ When picking up an object, replication needs to be considered and thus the inter
 
 With this in-mind the following is the flow for picking up an object:
 
-1. Every tick we fire a line trace from the player to identify if they are looking at an intractable actor.
-2. If we find an intractable, we enable a highlight material on it and display a UI prompt.
+1. Every tick we fire a line trace from the player to identify if they are looking at an interactable actor.
+2. If we find an interactable, we enable a highlight material on it and display a UI prompt.
 3. When a player attempts to pickup an object, an initial check is done on the player with a line trace again.
 4. The player then requests the server's RPC for handling picking up objects, this RPC performs validation (object within range, player looking at it, not held by another etc).
 5. Once the server has validated the request, it informs the object's class to execute the pickup logic.
@@ -24,3 +24,7 @@ Releasing a held object is very similar to picking it up, but this time more of 
 3. Once the player releases the key, the charge stops and calculates how long it was held (_this is clamped_) for how much strength the throw will be.
 4. It then informs the server RPC for dropping/throwing of the strength and the forwards vector it wishes to throw it at.
 5. The server passes the throw information to the object which detaches itself, re-enables any physics and replication, then applies a force to throw the object.
+
+## ICMInteractable Interface
+
+A generic interactable interface has been provided that any interactable object or actor can inherit from. This interface forces the developer to implement a material for looking at an object and also provides a way the object can configure the prompt text.
