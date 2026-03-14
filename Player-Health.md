@@ -1,0 +1,5 @@
+Player health is a value that is calculated in the background to add a sense of consequence to the world. Although the player doesn't need to be concerned with their health, if they take damage (eg. car crash, falling too far) they will have a damage value. If their health reaches zero, they will die and have to respawn.
+
+Health has a regen delay but after a player hasn't taken damage for the delay period, their health quickly regenerates back to full. This means that if a player repeatedly sustains damage they won't regen but if they get away from the damage source for long enough, their health will restore. This also still means that if the player receives a large enough damage amount, they will die straight away (eg. a high speed crash).
+
+To cause damage to a player, you can call the `UGameplayStatics::ApplyDamage();` supplying the references to the player (_Examples can be found in the code_).
