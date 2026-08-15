@@ -31,3 +31,9 @@ Blender has six (6) modes. These are:
 ## Weight Paint:
 
 ## Texture Paint:
+
+
+# Notes for Cars:
+- Start by wireframing an outline
+- Then fill in the car with squares
+- All components such as wheels and suspension components should be exact copies on each corner
