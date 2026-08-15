@@ -16,21 +16,21 @@ Blender has six (6) modes. These are:
 * Bevel
 * Loop Cut: Cuts into the object creating more edges and vertices that can be manipulated.
 * Knife: Allows custom cutting to create more edges and vertices.
-* Poly Build
-* Spin
+* Poly Build (Never used)
+* Spin (Never used)
 * Smooth: Fattens angles making the model smoother.
 * Edge Slide/Vertex Slide: Allows easy sliding of edges or vertices 
-* Shrink/Flatten
-* Shear
-* Rip Region
+* Shrink/Flatten (Never used)
+* Shear (Never used)
+* Rip Region (Never used)
 
-## Sculpt Mode:
+## Sculpt Mode: (Never used)
 
-## Vertex Paint:
+## Vertex Paint: (Never used)
 
-## Weight Paint:
+## Weight Paint: (Never used)
 
-## Texture Paint:
+## Texture Paint: (Never used)
 
 
 # Notes for Cars:
